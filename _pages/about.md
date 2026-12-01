@@ -75,8 +75,8 @@ Before UW, I conducted research on deep learning-based shoulder ultrasound medic
 <div class="home-section home-news">
 <h2>Updates</h2>
 <div class="home-news__pin">
-    <span class="news-date">Sep 2026</span>
-    <span class="news-content">Completed my Software Development Engineer Internship at <a href="https://www.amazon.jobs/"><strong>Amazon</strong></a> in September 2026.</span>
+    <span class="news-date">May 2027</span>
+    <span class="news-content">I’ll be joining the <strong>Amazon Robotics Vulcan Team</strong> in May 2027.</span>
 </div>
 
 <div class="home-news__recent" data-news-carousel>
@@ -92,6 +92,10 @@ Before UW, I conducted research on deep learning-based shoulder ultrasound medic
     <li class="home-news__slide is-active">
       <span class="news-date">Sep 2026</span>
       <span class="news-content"><a href="https://arxiv.org/abs/2605.02881"><strong>MolmoAct2</strong></a> (<strong>Spotlight</strong>), <a href="https://arxiv.org/abs/2603.16861"><strong>MolmoB0T</strong></a> (<strong>Oral</strong>), and <a href="https://arxiv.org/abs/2602.19313"><strong>TOPReward</strong></a> were accepted to the Conference on Robot Learning (CoRL) 2026.</span>
+    </li>
+    <li class="home-news__slide">
+      <span class="news-date">Sep 2026</span>
+      <span class="news-content">Completed my Software Development Engineer Internship at <a href="https://www.amazon.jobs/"><strong>Amazon</strong></a> in September 2026.</span>
     </li>
     <li class="home-news__slide">
       <span class="news-date">Jul 2026</span>

@@ -72,8 +72,8 @@ lang_url: /
 <div class="home-section home-news">
 <h2>動態</h2>
 <div class="home-news__pin">
-    <span class="news-date">2026.09</span>
-    <span class="news-content">2026 年 9 月完成在 <a href="https://www.amazon.jobs/"><strong>Amazon</strong></a> 擔任 Software Development Engineer Intern 的實習。</span>
+    <span class="news-date">2027.05</span>
+    <span class="news-content">我將於 2027 年 5 月加入 <strong>Amazon Robotics Vulcan Team</strong>。</span>
 </div>
 
 <div class="home-news__recent" data-news-carousel>
@@ -89,6 +89,10 @@ lang_url: /
     <li class="home-news__slide is-active">
       <span class="news-date">2026.09</span>
       <span class="news-content"><a href="https://arxiv.org/abs/2605.02881"><strong>MolmoAct2</strong></a>（<strong>Spotlight</strong>）、<a href="https://arxiv.org/abs/2603.16861"><strong>MolmoB0T</strong></a>（<strong>Oral</strong>）與 <a href="https://arxiv.org/abs/2602.19313"><strong>TOPReward</strong></a> 三篇論文皆獲 Conference on Robot Learning（CoRL）2026 接收。</span>
+    </li>
+    <li class="home-news__slide">
+      <span class="news-date">2026.09</span>
+      <span class="news-content">2026 年 9 月完成在 <a href="https://www.amazon.jobs/"><strong>Amazon</strong></a> 擔任 Software Development Engineer Intern 的實習。</span>
     </li>
     <li class="home-news__slide">
       <span class="news-date">2026.07</span>
