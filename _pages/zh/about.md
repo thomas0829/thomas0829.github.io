@@ -31,7 +31,7 @@ lang_url: /
 <div class="home-section home-about">
 
 <p>
-嗨，我是李英群，也可以叫我 Thomas。目前在<strong>華盛頓大學</strong>讀電機與電腦工程碩士。我將於 2027 年 5 月加入 <strong>Amazon Robotics Vulcan Team</strong>。我做的是面向真實機器人系統的 robot learning 與 software infrastructure，也包含 Vision-Language-Action (VLA) models 相關工作，以及把 policy 接到硬體時需要的 deployment、teleoperation、evaluation、real-time control 和 reward modeling tooling。
+嗨，我是李英群，也可以叫我 Thomas。目前在<strong>華盛頓大學</strong>讀電機與電腦工程碩士。我將於 2027 年 5 月加入 <strong>Amazon Robotics</strong>，在西雅圖的 <strong>Vulcan 團隊</strong>工作。我做的是面向真實機器人系統的 robot learning 與 software infrastructure，也包含 Vision-Language-Action (VLA) models 相關工作，以及把 policy 接到硬體時需要的 deployment、teleoperation、evaluation、real-time control 和 reward modeling tooling。
 </p>
 
 <p>
@@ -73,7 +73,7 @@ lang_url: /
 <h2>動態</h2>
 <div class="home-news__pin">
     <span class="news-date">2027.05</span>
-    <span class="news-content"><span aria-hidden="true">🎉</span> 我將於 2027 年 5 月加入 <strong>Amazon Robotics Vulcan Team</strong>。</span>
+    <span class="news-content"><span aria-hidden="true">🎉</span> 我將於 2027 年 5 月加入 <strong>Amazon Robotics</strong>，在西雅圖的 <strong>Vulcan 團隊</strong>工作。</span>
 </div>
 
 <div class="home-news__recent" data-news-carousel>
