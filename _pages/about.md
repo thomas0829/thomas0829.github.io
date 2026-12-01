@@ -34,7 +34,7 @@ redirect_from:
 <div class="home-section home-about">
 
 <p>
-Hi, I'm Ying-Chun Lee, and you can also call me Thomas. I'm a master's student in Electrical and Computer Engineering at the <strong>University of Washington</strong>. I build robot-learning and software infrastructure for real-robot systems, including work around Vision-Language-Action (VLA) models and the tooling that connects policies to hardware: deployment, teleoperation, evaluation, real-time control, and reward modeling.
+Hi, I'm Ying-Chun Lee, and you can also call me Thomas. I'm a master's student in Electrical and Computer Engineering at the <strong>University of Washington</strong>. I’ll join the <strong>Amazon Robotics Vulcan Team</strong> in May 2027. I build robot-learning and software infrastructure for real-robot systems, including work around Vision-Language-Action (VLA) models and the tooling that connects policies to hardware: deployment, teleoperation, evaluation, real-time control, and reward modeling.
 </p>
 
 <p>
@@ -76,7 +76,7 @@ Before UW, I conducted research on deep learning-based shoulder ultrasound medic
 <h2>Updates</h2>
 <div class="home-news__pin">
     <span class="news-date">May 2027</span>
-    <span class="news-content">I’ll be joining the <strong>Amazon Robotics Vulcan Team</strong> in May 2027.</span>
+    <span class="news-content"><span aria-hidden="true">🎉</span> I’ll be joining the <strong>Amazon Robotics Vulcan Team</strong> in May 2027.</span>
 </div>
 
 <div class="home-news__recent" data-news-carousel>
