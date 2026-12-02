@@ -309,6 +309,34 @@
   }
 }
 
+@media (max-width: 1000px) {
+  .pub-page__item--corl {
+    container-type: inline-size;
+
+    .pub-page__content > .pub-page__venue {
+      grid-column: 1 / -1;
+
+      @supports (font-size: 1cqi) {
+        // Keep the mixed units for the browser to resolve.
+        font-size: unquote("min(0.88em, 3.25cqi)");
+        white-space: nowrap;
+      }
+    }
+
+    .pub-page__content > .pub-page__links {
+      grid-column: 1;
+    }
+
+    .pub-page__citation {
+      grid-row: 5;
+    }
+
+    .pub-page__badge {
+      padding-inline: 0.4em;
+    }
+  }
+}
+
 .pub-page__title {
   overflow-wrap: anywhere;
   font-weight: 700;
