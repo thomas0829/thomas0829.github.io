@@ -76,7 +76,7 @@ Before UW, I conducted research on deep learning-based shoulder ultrasound medic
 <h2>Updates</h2>
 <div class="home-news__pin">
     <span class="news-date">May 2027</span>
-    <span class="news-content"><span aria-hidden="true">🎉</span> Joining <strong>Amazon Robotics</strong> on the <strong>Vulcan team</strong> in Seattle.</span>
+    <span class="news-content"><span aria-hidden="true">🎉</span> Joining <strong>Amazon Robotics</strong> as a Software Development Engineer on the <strong>Vulcan team</strong> in Seattle.</span>
 </div>
 
 <div class="home-news__recent" data-news-carousel>

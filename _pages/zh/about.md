@@ -73,7 +73,7 @@ lang_url: /
 <h2>動態</h2>
 <div class="home-news__pin">
     <span class="news-date">2027.05</span>
-    <span class="news-content"><span aria-hidden="true">🎉</span> 即將加入 <strong>Amazon Robotics</strong>，在西雅圖與 <strong>Vulcan 團隊</strong>共事。</span>
+    <span class="news-content"><span aria-hidden="true">🎉</span> 即將加入 <strong>Amazon Robotics</strong>，在西雅圖的 <strong>Vulcan 團隊</strong>擔任 Software Development Engineer。</span>
 </div>
 
 <div class="home-news__recent" data-news-carousel>
